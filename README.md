@@ -1,3 +1,4 @@
+[![TomeVault: Gold](https://tomevault.io/api/badge/v1/grade/ivanm696/vscode-1.107.1)](https://tomevault.io/tome/ivanm696/vscode-1.107.1)
 # vscode-1.107.1
 vscode-1.107.1
 # Visual Studio Code
